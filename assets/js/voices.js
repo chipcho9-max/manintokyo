@@ -21,7 +21,7 @@
 (function () {
   "use strict";
 
-  var UPDATED = "2026-11-25";
+  var UPDATED = "2026-12-02";
 
   var LABEL = {
     en: { updated: "Last updated", source: "Source", why: "Why a long-horizon holder should care", empty: "No entries yet." },
@@ -31,6 +31,23 @@
 
   /* d = date of the statement (YYYY-MM-DD), t = quote, why = this site's reading */
   var VOICES = [
+    {
+      d: "2026-12-01",
+      who: { en: "Matt Murphy", ja: "マット・マーフィー", ko: "맷 머피" },
+      role: { en: "Chairman and CEO, Marvell", ja: "Marvell 会長兼CEO", ko: "마벨 회장 겸 CEO" },
+      where: { en: "Q3 FY2027 earnings call", ja: "2027年度第3四半期 決算説明会", ko: "FY2027 3분기 실적 발표" },
+      url: "https://earningscalls.dev/transcripts/marvell-technology-inc_mrvl_earnings_call_transcript_2026-12-01",
+      t: {
+        en: "Our fiscal 2028 revenue outlook is now above $22 billion, reflecting year-over-year growth of more than 80%.",
+        ja: "2028年度の売上見通しは現在220億ドル超で、前年比80%を超える成長を反映している。",
+        ko: "2028 회계연도 매출 전망은 이제 220억 달러 이상으로, 전년 대비 80% 넘는 성장을 반영한다."
+      },
+      why: {
+        en: "Marvell designs custom chips for the largest cloud companies, and Murphy said on the same call that its customers include all four big US ones. A forecast this steep depends on a handful of buyers continuing to spend. He also said the plan already assumes their spending growth slows. Read that alongside the Alphabet, Microsoft and Amazon entries below: a supplier's outlook is only as durable as its few customers' budgets, and those budgets are set one year at a time.",
+        ja: "Marvellは大手クラウド企業向けにカスタムチップを設計する会社で、マーフィー氏は同じ説明会で、米国の大手4社すべてが顧客だと述べました。これほど急な予測は、ごく少数の買い手が支出を続けることにかかっています。同氏は、計画はすでに顧客の支出の伸びが鈍ることを前提にしているとも述べました。下のAlphabet、Microsoft、Amazonの項目と並べて読んでください。供給側の見通しは、少数の顧客の予算と同じだけしか持続せず、その予算は1年ごとに決められます。",
+        ko: "마벨은 대형 클라우드 기업을 위한 맞춤형 칩을 설계하는 회사로, 머피는 같은 실적 발표에서 미국 4대 기업이 모두 고객이라고 말했습니다. 이렇게 가파른 전망은 소수의 구매자가 계속 돈을 쓰는 데 달려 있습니다. 그는 계획이 이미 고객들의 지출 증가세가 둔화하는 것을 전제로 한다고도 말했습니다. 아래 알파벳, 마이크로소프트, 아마존 항목과 나란히 읽으십시오. 공급자의 전망은 소수 고객의 예산만큼만 지속되고, 그 예산은 한 해씩 정해집니다."
+      }
+    },
     {
       d: "2026-11-24",
       who: { en: "Jeff Clarke", ja: "ジェフ・クラーク", ko: "제프 클라크" },
